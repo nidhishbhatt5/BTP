@@ -1,0 +1,22 @@
+# ============================================================================
+# Hetero-Designer: Requirements
+# ============================================================================
+# Core deep learning framework
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+
+# Hugging Face ecosystem — for loading sentence-transformers and LLMs
+transformers>=4.36.0
+sentence-transformers>=2.2.0
+datasets>=2.16.0
+accelerate>=0.25.0
+
+# Numerical / data
+numpy>=1.24.0
+pandas>=1.5.0
+scikit-learn>=1.3.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
